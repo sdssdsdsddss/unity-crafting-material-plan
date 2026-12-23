@@ -1,0 +1,1 @@
+{"name": "Reusable.CraftingPlan.Tests", "references": ["Reusable.CraftingPlan"], "includePlatforms": ["Editor"], "optionalUnityReferences": ["TestAssemblies"], "autoReferenced": false}
